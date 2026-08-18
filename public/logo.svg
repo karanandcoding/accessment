@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect width="40" height="40" rx="10" fill="#0F121A"/>
+  <rect x="0.5" y="0.5" width="39" height="39" rx="9.5" stroke="#1F2738"/>
+  <path d="M12 21L19 14V20H28L21 27V21H12Z" fill="url(#qp-gradient)"/>
+  <defs>
+    <linearGradient id="qp-gradient" x1="12" y1="14" x2="28" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E599"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+</svg>
